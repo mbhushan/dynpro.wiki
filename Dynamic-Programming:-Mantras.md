@@ -7,13 +7,14 @@ point to v means subproblem v can only be solved
 once the answers to u1....uk are known.
 ```
 
-#### Mantra: Common subproblems
+#### Mantra: Common subproblems - FOUR FOLD PATHS
 ```
-Finding the right subproblem takes creativity and experimentation. But there are a few
+Finding the right subproblem takes creativity and experimentation. 
+But there are a few standard choices that seem to arise repeatedly 
+in dynamic programming.
 
-standard choices that seem to arise repeatedly in dynamic programming.
-
-i. The input is x1; x2; : : : ; xn and a subproblem is x1; x2; : : : ; xi.
+i. The input is x1; x2; : : : ; xn and a 
+subproblem is x1; x2; : : : ; xi.
 
 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10
 
@@ -21,7 +22,8 @@ The number of subproblems is therefore linear.
 
 ==============================================================================================
 
-ii. The input is x1; : : : ; xn, and y1; : : : ; ym. A subproblem is x1; : : : ; xi and y1; : : : ; yj.
+ii. The input is x1; : : : ; xn, and y1; : : : ; ym. A subproblem 
+is x1; : : : ; xi and y1; : : : ; yj.
 
 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10
 
@@ -31,11 +33,14 @@ The number of subproblems is O(m*n).
 
 ==============================================================================================
 
-iii. The input is x1; : : : ; xn and a subproblem is xi; xi+1; : : : ; xj .
+iii. The input is x1; : : : ; xn and a subproblem 
+is xi; xi+1; : : : ; xj .
 
 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10
 
 The number of subproblems is O(n^2).
+
+==============================================================================================
 
 iv. The input is a rooted tree. A subproblem is a rooted subtree.
 

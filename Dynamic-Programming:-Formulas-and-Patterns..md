@@ -20,6 +20,21 @@ isMatch("ab", "?*") → true
 isMatch("aab", "c*a*b") → false
 ```
 
+|            |   |   |   |   |   |          |
+|------------|---|---|---|---|---|----------|
+| (str, pat) | 0 | x | ? | y | * | z        |
+| 0          | T | F | F | F | F | F        |
+| x          | F | T | F | F | F | F        |
+| a          | F | F | T | F | F | F        |
+| y          | F | F | F | T | T | F        |
+| b          | F | F | F | F | T | F        |
+| c          | F | F | F | F | T | F        |
+| d          | F | F | F | F | T | F        |
+| z          | F | F | F | F | T | T(match) |
+
+- Time Complexity: O(n * m)
+- Space Complexity: O(n * m)
+
 
 #### (34). Longest Bitonic Sequence.
 ```

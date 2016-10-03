@@ -20,6 +20,21 @@ isMatch("ab", "?*") → true
 isMatch("aab", "c*a*b") → false
 ```
 
+```
+Formula:
+
+String []S  = "xaybcdz";
+String []P = "x?y*z";
+
+if (S[i] == P[j] || P[j] == '?') {
+    T[i][j] = T[i-1][j-1];
+} else if (P[j] == '*') {
+    T[i][j] = T[i-1][j] || T[i][j-1];
+} else {
+    T[i][j] = false;
+}
+```
+
 |            |   |   |   |   |   |          |
 |------------|---|---|---|---|---|----------|
 | (str, pat) | 0 | x | ? | y | * | z        |
